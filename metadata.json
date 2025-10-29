@@ -1,0 +1,5 @@
+{
+  "name": "InstaCaption AI",
+  "description": "An AI-powered application that generates engaging Instagram captions for your photos. Simply upload an image, and let the AI craft the perfect caption with relevant hashtags.",
+  "requestFramePermissions": []
+}
